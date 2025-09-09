@@ -1,0 +1,101 @@
+.create-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+}
+
+.poll-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.poll-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.add-btn {
+  background: #666;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #444;
+}
+
+.submit-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.submit-btn:hover {
+  background: #0056b3;
+}
+
+.success-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: #e6ffed;
+  border: 1px solid #a6f4c5;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.success-box a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.preview-box {
+  margin-top: 30px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.preview-box h2 {
+  margin-bottom: 10px;
+}
+
+.preview-question {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.preview-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.preview-box li {
+  background: white;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
